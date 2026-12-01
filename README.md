@@ -1,8 +1,8 @@
 # GLASSJAW — Break the Pattern
 
-[![best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000/entries)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000/prize)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/agungtriyonode/arcade-game/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/agungtriyonode/arcade-game/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 You are a core of energy in a crystal arena. Waves of crystals close in —
 shatter them with pulses before they touch you.
